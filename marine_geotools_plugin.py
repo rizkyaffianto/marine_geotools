@@ -61,12 +61,7 @@ class MarineGeoToolsPlugin:
 
         # --- SBP Tools Dropdown Button ---
         self._sbp_root_menu = self._build_sbp_root_menu()
-        
-        # Add SBP Menu to QGIS MenuBar
-        self._sbp_main_menu = QMenu("SBP Tools", self.iface.mainWindow())
-        self._sbp_main_menu.addActions(self._sbp_root_menu.actions())
-        self.iface.mainWindow().menuBar().addMenu(self._sbp_main_menu)
-        
+
         # Add SBP Dropdown Button to Toolbar
         sbp_icon_path = str(Path(__file__).resolve().parent / 'icons' / 'sbp_profile.svg')
         sbp_icon = QIcon(sbp_icon_path)
